@@ -60,6 +60,7 @@ vim.lsp.config('clangd', {
     '--background-index',
     '--completion-style=detailed',
     '--fallback-style=llvm',
+    '--query-driver=/usr/bin/arm-none-eabi-*',
   },
   filetypes = { 'c', 'cpp', 'objc', 'objcpp', 'cuda' },
   root_markers = { '.clangd', '.clang-format', 'CMakeLists.txt', 'compile_commands.json', '.git' },
